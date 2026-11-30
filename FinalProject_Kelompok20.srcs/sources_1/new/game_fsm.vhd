@@ -1,0 +1,298 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.NUMERIC_STD.ALL;
+use work.game_pkg.ALL;
+
+entity game_fsm is
+    port (
+        -- clock dan reset
+        clk                 : in  std_logic;
+        rst                 : in  std_logic;
+
+        -- inputs
+        start_enable        : in  std_logic;
+        restart_pulse       : in  std_logic;
+        hard_mode_switch    : in  std_logic;
+        button_valid        : in  std_logic;
+        answer_correct      : in  std_logic;
+
+        -- display
+        display_done        : in  std_logic;
+        timeout             : in  std_logic;
+        current_level       : in  level_t;
+        display_start       : out std_logic;
+        display_length      : out level_t;
+
+        -- game sequence
+        game_reset          : out std_logic;
+        sequence_clear      : out std_logic;
+        random_next         : out std_logic;
+        sequence_write_en   : out std_logic;
+        sequence_write_addr : out address_t;
+        
+        -- enable input dan validasi
+        input_enable        : out std_logic;
+        input_check_enable  : out std_logic;
+        check_read_addr     : out address_t;
+
+        -- timer
+        timer_load          : out std_logic;
+        timer_run           : out std_logic;
+
+        -- score dan level
+        score_increment     : out std_logic;
+        level_increment     : out std_logic;
+
+        -- difficulty
+        difficulty_mode     : out std_logic;
+
+        -- hasil permainan
+        game_over_req       : out std_logic;
+        win_req             : out std_logic;
+        game_status         : out std_logic_vector(1 downto 0)
+    );
+end entity game_fsm;
+
+architecture RTL of game_fsm is
+    type state_t is (
+        IDLE,
+        RESET_GAME,
+        REQUEST_RANDOM,
+        STORE_COLOR,
+        START_DISPLAY,
+        WAIT_DISPLAY,
+        START_INPUT_TIMER,
+        WAIT_INPUT,
+        CHECK_INPUT,
+        LEVEL_COMPLETE,
+        NEXT_LEVEL,
+        GAME_OVER,
+        WIN
+    );
+
+    signal state_reg       : state_t := IDLE;
+    signal state_next      : state_t := IDLE;
+    signal input_index_reg : address_t := (others => '0');
+    signal difficulty_reg  : std_logic := '0';
+
+    constant ONE_LEVEL : level_t := to_unsigned(1, level_t'length);
+begin
+
+    --------------------------------------------------------------------
+    -- 1. State register dan internal registers
+    --------------------------------------------------------------------
+    process (clk)
+    begin
+        if rising_edge(clk) then
+            if rst = '1' then
+                state_reg       <= IDLE;
+                input_index_reg <= (others => '0');
+                difficulty_reg  <= '0';
+            else
+                state_reg <= state_next;
+
+                -- set difficulty 
+                if state_reg = RESET_GAME then
+                    difficulty_reg  <= hard_mode_switch;
+                    input_index_reg <= (others => '0');
+
+                -- cek sequence dari indeks 0
+                elsif state_reg = START_INPUT_TIMER then
+                    input_index_reg <= (others => '0');
+
+                -- kalau jawaban bener lanjut
+                elsif state_reg = CHECK_INPUT then
+                    if answer_correct = '1' then
+                        if input_index_reg < (current_level - ONE_LEVEL) then
+                            input_index_reg <= input_index_reg + 1;
+                        end if;
+                    end if;
+                end if;
+            end if;
+        end if;
+    end process;
+
+    --------------------------------------------------------------------
+    -- 2. logic next state
+    --------------------------------------------------------------------
+    process (
+        state_reg,
+        start_enable,
+        restart_pulse,
+        display_done,
+        button_valid,
+        timeout,
+        answer_correct,
+        current_level,
+        input_index_reg
+    )
+    begin
+        state_next <= state_reg; 
+
+        case state_reg is
+            when IDLE =>
+                if start_enable = '1' then
+                    state_next <= RESET_GAME;
+                end if;
+
+            when RESET_GAME =>
+                if start_enable = '1' then
+                    state_next <= REQUEST_RANDOM;
+                else
+                    state_next <= IDLE;
+                end if;
+
+            when GAME_OVER | WIN =>
+                if (restart_pulse = '1') and (start_enable = '1') then
+                    state_next <= RESET_GAME;
+                elsif start_enable = '0' then
+                    state_next <= IDLE;
+                end if;
+
+            when others =>
+                -- restart
+                if (restart_pulse = '1') and (start_enable = '1') then
+                    state_next <= RESET_GAME;
+
+                -- switch mati = menyelesaikan game
+                elsif start_enable = '0' then
+                    state_next <= IDLE;
+
+                
+                -- timeout terlebih dahulu baru check inout button
+                elsif (timeout = '1') and
+                      ((state_reg = WAIT_INPUT) or (state_reg = CHECK_INPUT)) then
+                    state_next <= GAME_OVER;
+
+                else
+                    case state_reg is
+                        when REQUEST_RANDOM =>
+                            state_next <= STORE_COLOR;
+
+                        when STORE_COLOR =>
+                            state_next <= START_DISPLAY;
+
+                        when START_DISPLAY =>
+                            state_next <= WAIT_DISPLAY;
+
+                        when WAIT_DISPLAY =>
+                            if display_done = '1' then
+                                state_next <= START_INPUT_TIMER;
+                            end if;
+
+                        when START_INPUT_TIMER =>
+                            state_next <= WAIT_INPUT;
+
+                        when WAIT_INPUT =>
+                            if button_valid = '1' then
+                                state_next <= CHECK_INPUT;
+                            end if;
+
+                        when CHECK_INPUT =>
+                            -- selain 1 maka salah
+                            if answer_correct /= '1' then
+                                state_next <= GAME_OVER;
+                            elsif input_index_reg = (current_level - ONE_LEVEL) then
+                                state_next <= LEVEL_COMPLETE;
+                            else
+                                state_next <= WAIT_INPUT;
+                            end if;
+
+                        when LEVEL_COMPLETE =>
+                            if current_level = MAX_LEVEL then
+                                state_next <= WIN;
+                            else
+                                state_next <= NEXT_LEVEL;
+                            end if;
+
+                        when NEXT_LEVEL =>
+                            state_next <= REQUEST_RANDOM;
+
+                        when others =>
+                            state_next <= IDLE;
+                    end case;
+                end if;
+        end case;
+    end process;
+
+    --------------------------------------------------------------------
+    -- 3. output logic
+    --------------------------------------------------------------------
+    process (state_reg, current_level, input_index_reg, difficulty_reg)
+    begin
+        -- value default
+        game_reset          <= '0';
+        sequence_clear      <= '0';
+        random_next         <= '0';
+        sequence_write_en   <= '0';
+        sequence_write_addr <= (others => '0');
+
+        display_start       <= '0';
+        display_length      <= (others => '0');
+
+        input_enable        <= '0';
+        input_check_enable  <= '0';
+        check_read_addr     <= (others => '0');
+
+        timer_load          <= '0';
+        timer_run           <= '0';
+
+        score_increment     <= '0';
+        level_increment     <= '0';
+
+        difficulty_mode     <= difficulty_reg;
+        game_over_req       <= '0';
+        win_req             <= '0';
+        game_status         <= "01"; 
+
+        case state_reg is
+            when IDLE =>
+                game_status <= "00";
+
+            when RESET_GAME =>
+                game_reset     <= '1';
+                sequence_clear <= '1';
+
+            when REQUEST_RANDOM =>
+                random_next <= '1';
+
+            when STORE_COLOR =>
+                sequence_write_en   <= '1';
+                sequence_write_addr <= current_level - ONE_LEVEL;
+
+            when START_DISPLAY =>
+                display_start  <= '1';
+                display_length <= current_level;
+
+            when WAIT_DISPLAY =>
+                null;
+
+            when START_INPUT_TIMER =>
+                timer_load <= '1';
+
+            when WAIT_INPUT =>
+                input_enable <= '1';
+                timer_run    <= '1';
+
+            when CHECK_INPUT =>
+                input_check_enable <= '1';
+                check_read_addr    <= input_index_reg;
+                timer_run          <= '1';
+
+            when LEVEL_COMPLETE =>
+                score_increment <= '1';
+
+            when NEXT_LEVEL =>
+                level_increment <= '1';
+
+            when GAME_OVER =>
+                game_over_req <= '1';
+                game_status   <= "10";
+
+            when WIN =>
+                win_req     <= '1';
+                game_status <= "11";
+        end case;
+    end process;
+
+end architecture RTL;
