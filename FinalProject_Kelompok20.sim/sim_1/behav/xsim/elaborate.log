@@ -12,8 +12,10 @@ Compiling package std.standard
 Compiling package std.textio
 Compiling package ieee.std_logic_1164
 Compiling package ieee.numeric_std
-Compiling package xil_defaultlib.game_pkg
 Compiling package std.env
+Compiling package xil_defaultlib.game_pkg
+Compiling architecture rtl of entity xil_defaultlib.button_controller [\button_controller(debounce_cycl...]
 Compiling architecture rtl of entity xil_defaultlib.game_fsm [game_fsm_default]
+Compiling architecture combinational of entity xil_defaultlib.answer_validator [answer_validator_default]
 Compiling architecture sim of entity xil_defaultlib.game_fsm_tb
 Built simulation snapshot game_fsm_tb_behav

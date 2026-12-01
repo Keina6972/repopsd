@@ -1,4 +1,8 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/button_controller.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'button_controller'
 INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/game_pkg.vhd" into library xil_defaultlib
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/answer_validator.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'answer_validator'
 INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/game_fsm.vhd" into library xil_defaultlib
 INFO: [VRFC 10-3107] analyzing entity 'game_fsm'
 INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd" into library xil_defaultlib

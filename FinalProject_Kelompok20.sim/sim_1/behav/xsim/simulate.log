@@ -1,1 +1,7 @@
 Time resolution is 1 ps
+Note: START: Gaby's Enigma input/FSM simulation
+Time: 0 ps  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
+Note: TEST 1: Wrong answer -> GAME_OVER
+Time: 75 ns  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
+Note: TEST 2: Restart from GAME_OVER
+Time: 425 ns  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
