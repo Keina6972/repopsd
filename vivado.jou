@@ -3,23 +3,24 @@
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Tue Dec  1 14:50:35 2026
-# Process ID         : 3628
-# Current directory  : C:/Users/ASUS/PSD/Finpro
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent21868 C:\Users\ASUS\PSD\Finpro\FinalProject_Kelompok20.xpr
-# Log file           : C:/Users/ASUS/PSD/Finpro/vivado.log
-# Journal file       : C:/Users/ASUS/PSD/Finpro\vivado.jou
-# Running On         : LAPTOP-A3M5OJKO
+# Start of session at: Tue Dec  1 15:47:45 2026
+# Process ID         : 10208
+# Current directory  : C:/ASLI INI PSD KEREN BANGET/repopsd
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent15372 C:\ASLI INI PSD KEREN BANGET\repopsd\FinalProject_Kelompok20.xpr
+# Log file           : C:/ASLI INI PSD KEREN BANGET/repopsd/vivado.log
+# Journal file       : C:/ASLI INI PSD KEREN BANGET/repopsd\vivado.jou
+# Running On         : Gabriella
 # Platform           : Windows 11
-# Operating System   : 26200
-# Processor Detail   : Intel(R) Core(TM) Ultra 7 155H
-# CPU Frequency      : 2995 MHz
-# CPU Physical cores : 16
-# CPU Logical cores  : 22
-# Host memory        : 16639 MB
-# Swap memory        : 12884 MB
-# Total Virtual      : 29524 MB
-# Available Virtual  : 3820 MB
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 5 5600H with Radeon Graphics         
+# CPU Frequency      : 3294 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 7951 MB
+# Swap memory        : 12632 MB
+# Total Virtual      : 20584 MB
+# Available Virtual  : 5072 MB
 #-----------------------------------------------------------
 start_gui
-open_project C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.xpr
+open_project {C:/ASLI INI PSD KEREN BANGET/repopsd/FinalProject_Kelompok20.xpr}
+update_compile_order -fileset sources_1

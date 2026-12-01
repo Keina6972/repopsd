@@ -1,37 +1,41 @@
-INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 29-aug-2027.
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 06-sep-2027.
 #-----------------------------------------------------------
 # Vivado v2026.1 (64-bit)
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Tue Dec  1 14:50:35 2026
-# Process ID         : 3628
-# Current directory  : C:/Users/ASUS/PSD/Finpro
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent21868 C:\Users\ASUS\PSD\Finpro\FinalProject_Kelompok20.xpr
-# Log file           : C:/Users/ASUS/PSD/Finpro/vivado.log
-# Journal file       : C:/Users/ASUS/PSD/Finpro\vivado.jou
-# Running On         : LAPTOP-A3M5OJKO
+# Start of session at: Tue Dec  1 15:47:45 2026
+# Process ID         : 10208
+# Current directory  : C:/ASLI INI PSD KEREN BANGET/repopsd
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent15372 C:\ASLI INI PSD KEREN BANGET\repopsd\FinalProject_Kelompok20.xpr
+# Log file           : C:/ASLI INI PSD KEREN BANGET/repopsd/vivado.log
+# Journal file       : C:/ASLI INI PSD KEREN BANGET/repopsd\vivado.jou
+# Running On         : Gabriella
 # Platform           : Windows 11
-# Operating System   : 26200
-# Processor Detail   : Intel(R) Core(TM) Ultra 7 155H
-# CPU Frequency      : 2995 MHz
-# CPU Physical cores : 16
-# CPU Logical cores  : 22
-# Host memory        : 16639 MB
-# Swap memory        : 12884 MB
-# Total Virtual      : 29524 MB
-# Available Virtual  : 3820 MB
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 5 5600H with Radeon Graphics         
+# CPU Frequency      : 3294 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 7951 MB
+# Swap memory        : 12632 MB
+# Total Virtual      : 20584 MB
+# Available Virtual  : 5072 MB
 #-----------------------------------------------------------
 start_gui
-open_project C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.xpr
-INFO: [Project 1-313] Project file moved from 'C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20' since last save.
-WARNING: [filemgmt 56-2] Board Part Repository Path: Could not find the directory 'C:/Users/ASUS/cs6/vivado-boards/new', nor could it be found using path 'C:/Users/Faisal/Downloads/cs6/vivado-boards/new'.
-WARNING: [filemgmt 56-2] IP Repository Path: Could not find the directory 'C:/Users/ASUS/vivado-library-master', nor could it be found using path 'C:/Users/Faisal/Downloads/vivado-library-master'.
-INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.gen/sources_1'.
+open_project {C:/ASLI INI PSD KEREN BANGET/repopsd/FinalProject_Kelompok20.xpr}
+WARNING: [Board 49-91] Board repository path 'C:/Users/gabri/Documents/PSD/FPGA/DIGILENT/vivado-boards-master/new/board_files' does not exist, it will not be used to search board files.
+INFO: [Project 1-313] Project file moved from 'C:/Users/ASUS/PSD/Finpro' since last save.
+WARNING: [filemgmt 56-2] IP Repository Path: Could not find the directory 'C:/vivado-library-master', nor could it be found using path 'C:/Users/ASUS/vivado-library-master'.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/ASLI INI PSD KEREN BANGET/repopsd/FinalProject_Kelompok20.gen/sources_1'.
 Scanning sources...
 Finished scanning sources
+WARNING: [Project 1-5713] Board part 'digilentinc.com:zybo-z7-10:part0:1.2' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
 INFO: [IP_Flow 19-234] Refreshing IP repositories
-WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'c:/Users/ASUS/vivado-library-master'; Can't find the specified path.
+WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'c:/vivado-library-master'; Can't find the specified path.
 If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
-INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
-open_project: Time (s): cpu = 00:00:36 ; elapsed = 00:00:20 . Memory (MB): peak = 1753.207 ; gain = 343.133
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Users/gabri/Documents/PSD/2026.1/Vivado/data/ip'.
+open_project: Time (s): cpu = 00:00:38 ; elapsed = 00:00:24 . Memory (MB): peak = 1733.477 ; gain = 336.469
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 15:49:51 2026...
