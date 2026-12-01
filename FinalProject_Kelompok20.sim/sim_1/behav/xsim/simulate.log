@@ -1,7 +1,13 @@
 Time resolution is 1 ps
 Note: START: Gaby's Enigma input/FSM simulation
-Time: 0 ps  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
+Time: 0 ps  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
 Note: TEST 1: Wrong answer -> GAME_OVER
-Time: 75 ns  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
+Time: 75 ns  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
 Note: TEST 2: Restart from GAME_OVER
-Time: 425 ns  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
+Time: 425 ns  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
+Note: TEST 3: Timeout -> GAME_OVER
+Time: 535 ns  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
+Note: TEST 4: Difficulty is latched at restart
+Time: 550 ns  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd
+Note: TEST 5: Correct sequence through Level 10 -> WIN
+Time: 695 ns  Iteration: 0  Process: /game_fsm_tb/stimulus  File: C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd

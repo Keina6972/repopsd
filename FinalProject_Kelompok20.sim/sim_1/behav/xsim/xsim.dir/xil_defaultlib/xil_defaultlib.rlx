@@ -2,8 +2,8 @@
 2020.2
 Jun 16 2026
 11:10:11
-C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd,1795729325,vhdl2008,,,,game_fsm_tb,,,,,,,,
-C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/answer_validator.vhd,1796110341,vhdl2008,C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd,,,answer_validator,,,,,,,,
-C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/button_controller.vhd,1796109593,vhdl,C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd,,,button_controller,,,,,,,,
-C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/game_fsm.vhd,1795729168,vhdl2008,C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd,,,game_fsm,,,,,,,,
-C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/game_pkg.vhd,1796109593,vhdl,C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd;C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/game_fsm.vhd,,,game_pkg,,,,,,,,
+C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd,1796111297,vhdl2008,,,,game_fsm_tb,,,,,,,,
+C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sources_1/new/answer_validator.vhd,1796111297,vhdl2008,C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd,,,answer_validator,,,,,,,,
+C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sources_1/new/button_controller.vhd,1796111297,vhdl,C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd,,,button_controller,,,,,,,,
+C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sources_1/new/game_fsm.vhd,1796112032,vhdl2008,C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd,,,game_fsm,,,,,,,,
+C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sources_1/new/game_pkg.vhd,1796011210,vhdl,C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd;C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sources_1/new/game_fsm.vhd,,,game_pkg,,,,,,,,

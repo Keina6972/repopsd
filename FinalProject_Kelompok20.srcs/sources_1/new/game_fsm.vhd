@@ -41,6 +41,7 @@ entity game_fsm is
         input_enable        : out std_logic;
         input_check_enable  : out std_logic;
         check_read_addr     : out address_t;
+        checked_button_code : out color_t;
 
         -- Timer control
         timer_load          : out std_logic;
@@ -233,6 +234,7 @@ begin
         state_reg,
         current_level,
         input_index_reg,
+        button_code_reg,
         difficulty_reg
     )
     begin
@@ -249,6 +251,7 @@ begin
         input_enable        <= '0';
         input_check_enable  <= '0';
         check_read_addr     <= input_index_reg;
+        checked_button_code <= button_code_reg;
 
         timer_load          <= '0';
         timer_run           <= '0';

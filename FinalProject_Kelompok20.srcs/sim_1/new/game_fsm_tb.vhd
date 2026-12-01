@@ -46,6 +46,7 @@ architecture SIM of game_fsm_tb is
     signal input_enable        : std_logic;
     signal input_check_enable  : std_logic;
     signal check_read_addr     : address_t;
+    signal checked_button_code : color_t;
 
     signal timer_load          : std_logic;
     signal timer_run           : std_logic;
@@ -131,6 +132,7 @@ begin
             input_enable        => input_enable,
             input_check_enable  => input_check_enable,
             check_read_addr     => check_read_addr,
+            checked_button_code => checked_button_code,
             timer_load          => timer_load,
             timer_run           => timer_run,
             score_increment     => score_increment,
@@ -147,7 +149,7 @@ begin
     u_answer_validator : entity work.answer_validator
         port map (
             enable_check => input_check_enable,
-            btn_code     => button_code,
+            btn_code     => checked_button_code,
             seq_data     => seq_read_data,
             seq_valid    => seq_read_valid,
             is_correct   => answer_correct,
@@ -324,7 +326,9 @@ begin
 
         procedure pulse_restart is
         begin
+            wait until falling_edge(clk);
             restart_pulse <= '1';
+            wait until rising_edge(clk);
             wait until falling_edge(clk);
             restart_pulse <= '0';
         end procedure;
@@ -372,7 +376,9 @@ begin
         -- TEST 3: Timeout must cause GAME OVER.
         ------------------------------------------------------------------
         report "TEST 3: Timeout -> GAME_OVER" severity note;
+        wait until falling_edge(clk);
         timeout <= '1';
+        wait until rising_edge(clk);
         wait until falling_edge(clk);
         timeout <= '0';
         wait_for_status("10", 100);

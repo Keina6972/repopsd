@@ -4,8 +4,8 @@ vhdl xil_defaultlib  \
 "../../../../FinalProject_Kelompok20.srcs/sources_1/new/game_pkg.vhd" \
 
 vhdl2008 xil_defaultlib  \
-"../../../../FinalProject_Kelompok20.srcs/sources_1/new/answer_validator.vhd" \
 "../../../../FinalProject_Kelompok20.srcs/sources_1/new/game_fsm.vhd" \
+"../../../../FinalProject_Kelompok20.srcs/sources_1/new/answer_validator.vhd" \
 "../../../../FinalProject_Kelompok20.srcs/sim_1/new/game_fsm_tb.vhd" \
 
 # Do not sort compile order
