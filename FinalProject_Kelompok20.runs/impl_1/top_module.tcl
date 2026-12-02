@@ -1,5 +1,5 @@
 namespace eval ::optrace {
-  variable script "C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.runs/impl_1/top_module.tcl"
+  variable script "C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.runs/impl_1/top_module.tcl"
   variable category "vivado_impl"
 }
 
@@ -105,27 +105,27 @@ set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
   set_param general.usePosixSpawnForFork 1
-  set_param chipscope.maxJobs 5
-  set_param runs.launchOptions { -jobs 11  }
+  set_param chipscope.maxJobs 4
+  set_param runs.launchOptions { -jobs 16  }
 OPTRACE "create in-memory project" START { }
   create_project -in_memory -part xc7z010clg400-1
-  set_property board_part_repo_paths {C:/Xilinx/board_files} [current_project]
+  set_property board_part_repo_paths {C:/Users/Faisal/Downloads/cs6/vivado-boards/new} [current_project]
   set_property board_part digilentinc.com:zybo-z7-10:part0:1.2 [current_project]
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.cache/wt [current_project]
-  set_property parent.project_path C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.xpr [current_project]
-  set_property ip_repo_paths C:/Users/ASUS/vivado-library-master [current_project]
+  set_property webtalk.parent_dir C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.cache/wt [current_project]
+  set_property parent.project_path C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.xpr [current_project]
+  set_property ip_repo_paths C:/Users/Faisal/Downloads/vivado-library-master [current_project]
   update_ip_catalog
-  set_property ip_output_repo C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.cache/ip [current_project]
+  set_property ip_output_repo C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.runs/synth_1/top_module.dcp
+  add_files -quiet C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.runs/synth_1/top_module.dcp
 OPTRACE "read constraints: implementation" START { }
-  read_xdc C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/constrs_1/new/zybo_z7.xdc
+  read_xdc C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/constrs_1/new/zybo_z7.xdc
 OPTRACE "read constraints: implementation" END { }
 OPTRACE "read constraints: implementation_pre" START { }
 OPTRACE "read constraints: implementation_pre" END { }

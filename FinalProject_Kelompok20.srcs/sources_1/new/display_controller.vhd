@@ -72,6 +72,11 @@ architecture Behavioral of display_controller is
     signal active_color     : color_t := RED;
     signal active_led_en    : std_logic := '0';
 
+    -- Register khusus jalur audio untuk memutus jalur kombinasi
+    -- sequence_memory -> display_controller -> buzzer_controller.
+    signal tone_color_reg   : color_t := RED;
+    signal tone_enable_reg  : std_logic := '0';
+
     signal digit_counter    : integer range 0 to 3 := 0;
     signal score_tens       : std_logic_vector(3 downto 0);
     signal score_ones       : std_logic_vector(3 downto 0);
@@ -175,8 +180,27 @@ begin
     active_color  <= seq_data when disp_state = DISP_ON else echo_color;
     active_led_en <= '1' when (disp_state = DISP_ON) or (echo_enable = '1') else '0';
 
-    tone_color  <= active_color;
-    tone_enable <= active_led_en when (game_over = '0' and win = '0') else '0';
+    -- Pipeline satu clock pada jalur audio. LED tetap memakai sinyal
+    -- kombinasi asli; hanya jalur buzzer yang diregistrasi.
+    process(clk)
+    begin
+        if rising_edge(clk) then
+            if reset = '1' then
+                tone_color_reg  <= RED;
+                tone_enable_reg <= '0';
+            else
+                tone_color_reg <= active_color;
+                if active_led_en = '1' and game_over = '0' and win = '0' then
+                    tone_enable_reg <= '1';
+                else
+                    tone_enable_reg <= '0';
+                end if;
+            end if;
+        end if;
+    end process;
+
+    tone_color  <= tone_color_reg;
+    tone_enable <= tone_enable_reg;
 
     --------------------------------------------------------------------
     -- 2. Konversi BCD untuk Score (0..10) dan Timer (0..31)

@@ -3,45 +3,46 @@
     with args -log top_module.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_module.tcl
 
 
-INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 29-aug-2027.
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 30-aug-2027.
 #-----------------------------------------------------------
 # Vivado v2026.1 (64-bit)
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Tue Dec  1 15:32:47 2026
-# Process ID         : 35620
-# Current directory  : C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.runs/synth_1
+# Start of session at: Tue Dec  1 17:35:57 2026
+# Process ID         : 7428
+# Current directory  : C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.runs/synth_1
 # Command line       : vivado.exe -log top_module.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_module.tcl
-# Log file           : C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.runs/synth_1/top_module.vds
-# Journal file       : C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.runs/synth_1\vivado.jou
-# Running On         : LAPTOP-A3M5OJKO
+# Log file           : C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.runs/synth_1/top_module.vds
+# Journal file       : C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.runs/synth_1\vivado.jou
+# Running On         : Portable-BattleMachine
 # Platform           : Windows 11
-# Operating System   : 26200
-# Processor Detail   : Intel(R) Core(TM) Ultra 7 155H
-# CPU Frequency      : 2995 MHz
-# CPU Physical cores : 16
-# CPU Logical cores  : 22
-# Host memory        : 16639 MB
-# Swap memory        : 12884 MB
-# Total Virtual      : 29524 MB
-# Available Virtual  : 5053 MB
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 8845HS w/ Radeon 780M Graphics
+# CPU Frequency      : 3793 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 33600 MB
+# Swap memory        : 2147 MB
+# Total Virtual      : 35747 MB
+# Available Virtual  : 11479 MB
 #-----------------------------------------------------------
 
 ****** Vivado v2026.1 (64-bit)
   **** SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
   **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
   **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-  **** Start of session at: Tue Dec  1 15:32:47 2026
+  **** Start of session at: Tue Dec  1 17:35:57 2026
     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
     ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 
 source top_module.tcl -notrace
-create_project: Time (s): cpu = 00:00:21 ; elapsed = 00:00:16 . Memory (MB): peak = 585.621 ; gain = 270.293
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:07 . Memory (MB): peak = 581.832 ; gain = 267.719
 INFO: [IP_Flow 19-234] Refreshing IP repositories
-WARNING: [IP_Flow 19-2248] Failed to load user IP repository 'c:/Users/ASUS/vivado-library-master'; Can't find the specified path.
-If this directory should no longer be in your list of user repositories, go to the IP Settings dialog and remove it.
-INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/AMDDesignTools/2026.1/Vivado/data/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/Faisal/Downloads/vivado-library-master'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Vivado/2026.1/Vivado/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is c:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.cache/ip 
 Command: synth_design -top top_module -part xc7z010clg400-1
 Starting synth_design
 Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z010'
@@ -50,20 +51,291 @@ INFO: [Device 21-403] Loading part xc7z010clg400-1
 INFO: [Designutils 20-5008] Incremental synthesis strategy default
 INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
 INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
-INFO: [Synth 8-7075] Helper process launched with PID 13640
+INFO: [Synth 8-7075] Helper process launched with PID 13072
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:15 ; elapsed = 00:00:18 . Memory (MB): peak = 1437.234 ; gain = 576.969
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1449.035 ; gain = 573.742
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-638] synthesizing module 'top_module' [C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sources_1/new/top_module.vhd:41]
-ERROR: [Synth 8-5826] no such design unit 'clock_divider' in library 'work' [C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sources_1/new/top_module.vhd:151]
-ERROR: [Synth 8-285] failed synthesizing module 'top_module' [C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.srcs/sources_1/new/top_module.vhd:41]
+INFO: [Synth 8-638] synthesizing module 'top_module' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/top_module.vhd:41]
+INFO: [Synth 8-638] synthesizing module 'clock_divider' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/clock_divider.vhd:20]
+	Parameter CLK_FREQ_HZ bound to: 125000000 - type: integer 
+	Parameter SCAN_FREQ_HZ bound to: 1000 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'clock_divider' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/clock_divider.vhd:20]
+INFO: [Synth 8-638] synthesizing module 'button_controller' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/button_controller.vhd:23]
+	Parameter DEBOUNCE_CYCLES bound to: 2500000 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'button_controller' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/button_controller.vhd:23]
+INFO: [Synth 8-638] synthesizing module 'game_fsm' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/game_fsm.vhd:62]
+INFO: [Synth 8-256] done synthesizing module 'game_fsm' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/game_fsm.vhd:62]
+INFO: [Synth 8-638] synthesizing module 'lfsr' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/lfsr.vhd:36]
+	Parameter SEED bound to: 16'b1010110011100001 
+INFO: [Synth 8-256] done synthesizing module 'lfsr' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/lfsr.vhd:36]
+INFO: [Synth 8-638] synthesizing module 'sequence_memory' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/sequence_memory.vhd:41]
+INFO: [Synth 8-256] done synthesizing module 'sequence_memory' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/sequence_memory.vhd:41]
+INFO: [Synth 8-638] synthesizing module 'answer_validator' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/answer_validator.vhd:20]
+INFO: [Synth 8-256] done synthesizing module 'answer_validator' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/answer_validator.vhd:20]
+INFO: [Synth 8-638] synthesizing module 'score_counter' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/score_counter.vhd:30]
+INFO: [Synth 8-256] done synthesizing module 'score_counter' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/score_counter.vhd:30]
+INFO: [Synth 8-638] synthesizing module 'timer' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/timer.vhd:44]
+	Parameter CLK_FREQ bound to: 125000000 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'timer' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/timer.vhd:44]
+INFO: [Synth 8-638] synthesizing module 'display_controller' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/display_controller.vhd:62]
+	Parameter ON_CYCLES_NORMAL bound to: 62500000 - type: integer 
+	Parameter ON_CYCLES_HARD bound to: 31250000 - type: integer 
+	Parameter GAP_CYCLES bound to: 18750000 - type: integer 
+INFO: [Synth 8-226] default block is never used [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/display_controller.vhd:240]
+INFO: [Synth 8-638] synthesizing module 'seven_segment' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/seven_segment.vhd:16]
+	Parameter ACTIVE_LOW bound to: 0 - type: bool 
+INFO: [Synth 8-256] done synthesizing module 'seven_segment' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/seven_segment.vhd:16]
+INFO: [Synth 8-226] default block is never used [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/display_controller.vhd:260]
+INFO: [Synth 8-226] default block is never used [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/display_controller.vhd:277]
+INFO: [Synth 8-256] done synthesizing module 'display_controller' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/display_controller.vhd:62]
+INFO: [Synth 8-638] synthesizing module 'buzzer_controller' [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/buzzer_controller.vhd:29]
+	Parameter CLK_FREQ_HZ bound to: 125000000 - type: integer 
+	Parameter FEEDBACK_CYCLES bound to: 12500000 - type: integer 
+INFO: [Synth 8-226] default block is never used [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/buzzer_controller.vhd:85]
+INFO: [Synth 8-256] done synthesizing module 'buzzer_controller' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/buzzer_controller.vhd:29]
+INFO: [Synth 8-256] done synthesizing module 'top_module' (0#1) [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/top_module.vhd:41]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 1560.211 ; gain = 699.945
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1578.836 ; gain = 703.543
 ---------------------------------------------------------------------------------
-RTL Elaboration failed
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1578.836 ; gain = 703.543
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 1578.836 ; gain = 703.543
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1578.836 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/constrs_1/new/zybo_z7.xdc]
+Finished Parsing XDC File [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/constrs_1/new/zybo_z7.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/constrs_1/new/zybo_z7.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/top_module_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/top_module_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1655.246 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1655.246 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1655.246 ; gain = 779.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1655.246 ; gain = 779.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1655.246 ; gain = 779.953
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'disp_state_reg' in module 'display_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+               disp_idle |                              001 |                               00
+                 disp_on |                              010 |                               01
+                disp_gap |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'disp_state_reg' using encoding 'one-hot' in module 'display_controller'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1655.246 ; gain = 779.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   27 Bit       Adders := 1     
+	   2 Input   26 Bit       Adders := 2     
+	   2 Input   25 Bit       Adders := 1     
+	   2 Input   24 Bit       Adders := 1     
+	   2 Input   19 Bit       Adders := 1     
+	   2 Input    5 Bit       Adders := 2     
+	   2 Input    4 Bit       Adders := 14    
+	   4 Input    3 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   4 Input      1 Bit         XORs := 1     
++---Registers : 
+	               27 Bit    Registers := 1     
+	               26 Bit    Registers := 1     
+	               25 Bit    Registers := 1     
+	               24 Bit    Registers := 1     
+	               19 Bit    Registers := 1     
+	               16 Bit    Registers := 1     
+	               10 Bit    Registers := 1     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 13    
+	                2 Bit    Registers := 16    
+	                1 Bit    Registers := 15    
++---Muxes : 
+	   2 Input   26 Bit        Muxes := 3     
+	   3 Input   26 Bit        Muxes := 1     
+	   2 Input   25 Bit        Muxes := 1     
+	   2 Input   24 Bit        Muxes := 2     
+	   2 Input   23 Bit        Muxes := 1     
+	   2 Input   19 Bit        Muxes := 3     
+	   7 Input   18 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 3     
+	   3 Input    9 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 3     
+	   2 Input    4 Bit        Muxes := 16    
+	  14 Input    4 Bit        Muxes := 2     
+	   3 Input    4 Bit        Muxes := 1     
+	   4 Input    4 Bit        Muxes := 3     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 1     
+	   5 Input    2 Bit        Muxes := 1     
+	  14 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 42    
+	  10 Input    1 Bit        Muxes := 1     
+	   4 Input    1 Bit        Muxes := 1     
+	  14 Input    1 Bit        Muxes := 12    
+	   3 Input    1 Bit        Muxes := 5     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1743.246 ; gain = 867.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:27 ; elapsed = 00:00:28 . Memory (MB): peak = 1826.812 ; gain = 951.520
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:29 ; elapsed = 00:00:30 . Memory (MB): peak = 1908.984 ; gain = 1033.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1908.984 ; gain = 1033.691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:34 ; elapsed = 00:00:36 . Memory (MB): peak = 2113.980 ; gain = 1238.688
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:34 ; elapsed = 00:00:36 . Memory (MB): peak = 2113.980 ; gain = 1238.688
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:34 ; elapsed = 00:00:36 . Memory (MB): peak = 2113.980 ; gain = 1238.688
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:34 ; elapsed = 00:00:36 . Memory (MB): peak = 2113.980 ; gain = 1238.688
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:34 ; elapsed = 00:00:36 . Memory (MB): peak = 2113.980 ; gain = 1238.688
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:34 ; elapsed = 00:00:36 . Memory (MB): peak = 2113.980 ; gain = 1238.688
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    74|
+|3     |LUT1   |    82|
+|4     |LUT2   |    92|
+|5     |LUT3   |    46|
+|6     |LUT4   |   108|
+|7     |LUT5   |    82|
+|8     |LUT6   |   141|
+|9     |FDRE   |   352|
+|10    |FDSE   |    21|
+|11    |IBUF   |     9|
+|12    |OBUF   |    18|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:34 ; elapsed = 00:00:36 . Memory (MB): peak = 2113.980 ; gain = 1238.688
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:25 ; elapsed = 00:00:34 . Memory (MB): peak = 2113.980 ; gain = 1162.277
+Synthesis Optimization Complete : Time (s): cpu = 00:00:34 ; elapsed = 00:00:36 . Memory (MB): peak = 2113.980 ; gain = 1238.688
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 2123.125 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 74 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2126.789 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: a5d0591c
 INFO: [Common 17-83] Releasing license: Vivado_Synthesis
-10 Infos, 1 Warnings, 0 Critical Warnings and 3 Errors encountered.
-synth_design failed
-synth_design: Time (s): cpu = 00:00:25 ; elapsed = 00:00:57 . Memory (MB): peak = 1560.211 ; gain = 896.207
-ERROR: [Common 17-69] Command failed: Synthesis failed - please see the console or run log file for details
-INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 15:34:18 2026...
+49 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:39 ; elapsed = 00:00:43 . Memory (MB): peak = 2126.809 ; gain = 1466.844
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 2126.809 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.runs/synth_1/top_module.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_module_utilization_synth.rpt -pb top_module_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 17:36:57 2026...

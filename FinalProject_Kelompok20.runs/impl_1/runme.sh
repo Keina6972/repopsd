@@ -12,9 +12,9 @@ echo "Please update the PATH and LD_LIBRARY_PATH variables below, before executi
 exit
 
 if [ -z "$PATH" ]; then
-  PATH=C:/AMDDesignTools/2026.1/Vitis/bin;C:/AMDDesignTools/2026.1/Vivado/ids_lite/ISE/bin/nt64;C:/AMDDesignTools/2026.1/Vivado/ids_lite/ISE/lib/nt64:C:/AMDDesignTools/2026.1/Vivado/bin
+  PATH=C:/Vivado/2026.1/Vitis/bin;C:/Vivado/2026.1/Vivado/ids_lite/ISE/bin/nt64;C:/Vivado/2026.1/Vivado/ids_lite/ISE/lib/nt64:C:/Vivado/2026.1/Vivado/bin
 else
-  PATH=C:/AMDDesignTools/2026.1/Vitis/bin;C:/AMDDesignTools/2026.1/Vivado/ids_lite/ISE/bin/nt64;C:/AMDDesignTools/2026.1/Vivado/ids_lite/ISE/lib/nt64:C:/AMDDesignTools/2026.1/Vivado/bin:$PATH
+  PATH=C:/Vivado/2026.1/Vitis/bin;C:/Vivado/2026.1/Vivado/ids_lite/ISE/bin/nt64;C:/Vivado/2026.1/Vivado/ids_lite/ISE/lib/nt64:C:/Vivado/2026.1/Vivado/bin:$PATH
 fi
 export PATH
 
@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/ASUS/PSD/Finpro/FinalProject_Kelompok20.runs/impl_1'
+HD_PWD='C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

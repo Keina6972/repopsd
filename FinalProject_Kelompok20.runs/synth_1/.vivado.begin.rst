@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
 <ProcessHandle Version="1" Minor="0">
-    <Process Command="vivado.bat" Owner="ASUS" Host="LAPTOP-A3M5OJKO" Pid="12312" HostCore="22" HostMemory="016639741952">
+    <Process Command="vivado.bat" Owner="Faisal" Host="PORTABLE-BATTLE" Pid="32020" HostCore="16" HostMemory="033600110592">
     </Process>
 </ProcessHandle>
