@@ -4,7 +4,7 @@ use IEEE.NUMERIC_STD.ALL;
 
 entity seven_segment is
     generic (
-        ACTIVE_LOW : boolean := false
+        ACTIVE_LOW : boolean := true
     );
 
     port (
@@ -41,6 +41,7 @@ begin
 
     end process;
 
+    -- Common-anode: segmen menyala saat output LOW.
     seg <= not seg_data when ACTIVE_LOW else seg_data;
 
 end Behavioral;

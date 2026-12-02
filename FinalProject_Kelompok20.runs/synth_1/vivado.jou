@@ -3,8 +3,8 @@
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Tue Dec  1 17:35:57 2026
-# Process ID         : 7428
+# Start of session at: Wed Dec  2 17:15:15 2026
+# Process ID         : 12740
 # Current directory  : C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.runs/synth_1
 # Command line       : vivado.exe -log top_module.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source top_module.tcl
 # Log file           : C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.runs/synth_1/top_module.vds
@@ -19,6 +19,6 @@
 # Host memory        : 33600 MB
 # Swap memory        : 2147 MB
 # Total Virtual      : 35747 MB
-# Available Virtual  : 11479 MB
+# Available Virtual  : 15797 MB
 #-----------------------------------------------------------
 source top_module.tcl -notrace

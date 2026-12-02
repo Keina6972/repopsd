@@ -57,7 +57,6 @@ if {$::dispatch::connected} {
 
 OPTRACE "synth_1" START { ROLLUP_AUTO }
 set_param general.usePosixSpawnForFork 1
-set_param chipscope.maxJobs 4
 OPTRACE "Creating in-memory project" START { }
 create_project -in_memory -part xc7z010clg400-1
 
@@ -78,9 +77,8 @@ OPTRACE "Creating in-memory project" END { }
 OPTRACE "Adding files" START { }
 read_vhdl -library xil_defaultlib {
   C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/button_controller.vhd
-  C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/buzzer_controller.vhd
   C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/game_pkg.vhd
-  C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/seven_segment.vhd
+  C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/buzzer_controller.vhd
   C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/display_controller.vhd
   C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/lfsr.vhd
   C:/Users/Faisal/Downloads/Vivado/FinalProject_Kelompok20/FinalProject_Kelompok20.srcs/sources_1/new/score_counter.vhd

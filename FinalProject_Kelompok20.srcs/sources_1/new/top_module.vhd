@@ -3,10 +3,10 @@
 -- Project Name: FinalProject_Kelompok20 (Gaby's Enigma - Simon Says)
 -- Target Devices: Digilent Zybo Z7-10 (xc7z010clg400-1)
 -- Description:
---   Top-level integration menghubungkan seluruh modul permainan Simon Says:
---   clock_divider, button_controller, game_fsm, lfsr, sequence_memory,
---   answer_validator, score_counter, timer, display_controller, dan
---   buzzer_controller.
+--   Top-level integration tanpa seven-segment display:
+--   - led(3:0)       : 4 LED warna eksternal (Pmod JC1..JC4)
+--   - board_led(3:0) : 4 LED on-board Zybo (High Score / Current Level / Status)
+--   - buzzer         : Nada warna + peringatan waktu habis (Pmod JD10)
 ----------------------------------------------------------------------------------
 
 library IEEE;
@@ -26,15 +26,12 @@ entity top_module is
         ECHO_CYCLES      : positive := 18_750_000
     );
     port (
-        clk           : in  std_logic;
-        sw            : in  std_logic_vector(3 downto 0); -- sw(0)=start, sw(1)=hard, sw(2)=restart, sw(3)=rst
-        btn           : in  std_logic_vector(3 downto 0); -- btn(0..3)=RED, BLUE, GREEN, YELLOW
-        led           : out std_logic_vector(3 downto 0);
-        win_led       : out std_logic;
-        game_over_led : out std_logic;
-        seg           : out std_logic_vector(6 downto 0);
-        digit_select  : out std_logic_vector(3 downto 0);
-        buzzer        : out std_logic
+        clk       : in  std_logic;
+        sw        : in  std_logic_vector(3 downto 0); -- sw(0)=start, sw(1)=hard, sw(2)=restart, sw(3)=rst
+        btn       : in  std_logic_vector(3 downto 0); -- btn(0..3)=RED, BLUE, GREEN, YELLOW
+        led       : out std_logic_vector(3 downto 0); -- 4 LED warna eksternal
+        board_led : out std_logic_vector(3 downto 0); -- 4 LED on-board Zybo (LD3..LD0)
+        buzzer    : out std_logic
     );
 end entity top_module;
 
@@ -218,7 +215,6 @@ begin
             random_color => random_color
         );
 
-    -- Multiplexing alamat baca sequence_memory antara fase validasi dan fase display
     seq_read_addr <= check_read_addr when input_check_enable = '1' else disp_read_addr;
 
     u_sequence_memory : entity work.sequence_memory
@@ -282,8 +278,9 @@ begin
             clk             => clk,
             reset           => rst_or_game_reset,
             scan_tick       => scan_tick,
-            score           => current_score,
-            timer_value     => time_left,
+            level_value     => current_level,
+            high_score      => high_score,
+            game_status     => game_status,
             display_start   => display_start,
             display_length  => display_length,
             difficulty_mode => difficulty_mode,
@@ -296,11 +293,8 @@ begin
             win             => win_req,
             tone_color      => disp_tone_color,
             tone_enable     => disp_tone_enable,
-            seg             => seg,
-            digit_select    => digit_select,
             leds            => led,
-            win_led         => win_led,
-            game_over_led   => game_over_led
+            board_leds      => board_led
         );
 
     u_buzzer_controller : entity work.buzzer_controller
@@ -316,6 +310,8 @@ begin
             correct_feedback => score_increment,
             game_over        => game_over_req,
             win              => win_req,
+            timer_active     => timer_run,
+            time_left        => time_left,
             buzzer           => buzzer
         );
 

@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-| Date             : Tue Dec  1 17:37:57 2026
+| Date             : Wed Dec  2 17:17:26 2026
 | Host             : Portable-BattleMachine running 64-bit major release  (build 9200)
 | Command          : report_power -file top_module_power_routed.rpt -pb top_module_power_summary_routed.pb -rpx top_module_power_routed.rpx
 | Design           : top_module
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.113        |
+| Total On-Chip Power (W)  | 0.114        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.020        |
+| Dynamic (W)              | 0.021        |
 | Device Static (W)        | 0.093        |
 | Effective TJA (C/W)      | 11.5         |
 | Max Ambient (C)          | 83.7         |
@@ -53,15 +53,15 @@ Table of Contents
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
 | Clocks         |     0.004 |        3 |       --- |             --- |
-| Slice Logic    |     0.002 |     1014 |       --- |             --- |
-|   LUT as Logic |     0.002 |      426 |     17600 |            2.42 |
-|   CARRY4       |    <0.001 |       74 |      4400 |            1.68 |
-|   Register     |    <0.001 |      373 |     35200 |            1.06 |
+| Slice Logic    |     0.002 |     1073 |       --- |             --- |
+|   LUT as Logic |     0.002 |      430 |     17600 |            2.44 |
+|   CARRY4       |    <0.001 |       88 |      4400 |            2.00 |
+|   Register     |    <0.001 |      414 |     35200 |            1.18 |
 |   Others       |     0.000 |       16 |       --- |             --- |
-| Signals        |     0.002 |      804 |       --- |             --- |
-| I/O            |     0.012 |       27 |       100 |           27.00 |
+| Signals        |     0.003 |      843 |       --- |             --- |
+| I/O            |     0.012 |       18 |       100 |           18.00 |
 | Static Power   |     0.093 |          |           |                 |
-| Total          |     0.113 |          |           |                 |
+| Total          |     0.114 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -71,7 +71,7 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) | Powerup (A) | Budget (A)  | Margin (A) |
 +-----------+-------------+-----------+-------------+------------+-------------+-------------+------------+
-| Vccint    |       1.000 |     0.012 |       0.008 |      0.004 |       NA    | Unspecified | NA         |
+| Vccint    |       1.000 |     0.013 |       0.009 |      0.004 |       NA    | Unspecified | NA         |
 | Vccaux    |       1.800 |     0.006 |       0.000 |      0.005 |       NA    | Unspecified | NA         |
 | Vcco33    |       3.300 |     0.004 |       0.003 |      0.001 |       NA    | Unspecified | NA         |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |       NA    | Unspecified | NA         |
@@ -144,12 +144,14 @@ Table of Contents
 3.1 By Hierarchy
 ----------------
 
-+-----------------------+-----------+
-| Name                  | Power (W) |
-+-----------------------+-----------+
-| top_module            |     0.020 |
-|   u_button_controller |     0.002 |
-|   u_buzzer_controller |     0.001 |
-+-----------------------+-----------+
++------------------------+-----------+
+| Name                   | Power (W) |
++------------------------+-----------+
+| top_module             |     0.021 |
+|   u_button_controller  |     0.002 |
+|   u_buzzer_controller  |     0.002 |
+|   u_display_controller |     0.001 |
+|   u_game_fsm           |     0.001 |
++------------------------+-----------+
 
 
